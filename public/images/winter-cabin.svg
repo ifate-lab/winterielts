@@ -1,0 +1,147 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8DBBDF"/>
+      <stop offset="1" stop-color="#E5F3FC"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B6F0DC" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#A5D8F0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B98560"/>
+      <stop offset="1" stop-color="#80543F"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D7EAF8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <!-- Winter sky -->
+  <rect width="900" height="560" rx="35" fill="url(#sky)"/>
+
+  <!-- Aurora -->
+  <path d="M0 70 Q170 0 310 85 T610 65 T900 40 L900 170 Q700 110 540 155 T210 150 T0 180Z"
+        fill="url(#aurora)" opacity=".85"/>
+  <path d="M80 90 Q250 15 390 95 T690 85 T900 65"
+        stroke="#D1FFF0" stroke-width="13" opacity=".35" stroke-linecap="round"/>
+
+  <!-- Stars -->
+  <g fill="#FFFFFF">
+    <circle cx="110" cy="95" r="3"/>
+    <circle cx="245" cy="55" r="2"/>
+    <circle cx="730" cy="100" r="3"/>
+    <circle cx="820" cy="170" r="2"/>
+    <circle cx="490" cy="65" r="2"/>
+    <circle cx="650" cy="45" r="2"/>
+  </g>
+
+  <!-- Distant mountains -->
+  <path d="M0 330 L110 185 L185 290 L290 160 L410 320 L530 190 L650 310 L770 170 L900 330V560H0Z"
+        fill="#C1DDF0"/>
+  <path d="M110 185 L80 225 L110 211 L135 239 L110 185Z" fill="#FFFFFF"/>
+  <path d="M290 160 L255 210 L290 193 L330 231 L290 160Z" fill="#FFFFFF"/>
+  <path d="M770 170 L735 220 L770 200 L810 245 L770 170Z" fill="#FFFFFF"/>
+
+  <!-- Pine trees -->
+  <g fill="#557F9D">
+    <path d="M55 390 L95 265 L135 390Z"/>
+    <path d="M40 350 L95 225 L150 350Z"/>
+    <path d="M750 390 L795 235 L840 390Z"/>
+    <path d="M730 340 L795 200 L860 340Z"/>
+    <path d="M160 400 L195 295 L230 400Z"/>
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M95 225 L75 273 L95 260 L115 275Z"/>
+    <path d="M795 200 L770 250 L795 237 L820 255Z"/>
+    <path d="M195 295 L178 337 L195 326 L212 340Z"/>
+  </g>
+
+  <!-- Snow ground -->
+  <path d="M0 410 Q150 365 300 405 T600 405 T900 390 V560 H0Z"
+        fill="url(#snow)"/>
+
+  <!-- Cabin shadow -->
+  <ellipse cx="475" cy="425" rx="220" ry="28" fill="#A8C9DF" opacity=".45"/>
+
+  <!-- Cabin body -->
+  <rect x="330" y="245" width="300" height="175" rx="8" fill="url(#wood)"/>
+  <path d="M315 255 L475 115 L650 255Z" fill="#76503F"/>
+  <path d="M300 246 L475 103 L665 246 L644 260 L475 137 L322 260Z"
+        fill="#FFFFFF"/>
+  <path d="M320 253 L475 130 L640 253" stroke="#D9EAF5" stroke-width="9"/>
+
+  <!-- Roof snow -->
+  <path d="M300 245 L475 103 L665 245 L635 235 L475 120 L330 240Z"
+        fill="#F9FDFF"/>
+
+  <!-- Chimney -->
+  <rect x="565" y="105" width="35" height="80" fill="#A7B9C7"/>
+  <path d="M558 110 H607 V122 H558Z" fill="#FFFFFF"/>
+  <path d="M565 135 H600" stroke="#839DB2" stroke-width="4"/>
+
+  <!-- Warm windows -->
+  <g>
+    <rect x="360" y="275" width="75" height="90" rx="5" fill="#F5C87C"/>
+    <rect x="368" y="283" width="59" height="74" fill="#FFE5A9"/>
+    <path d="M397 283 V357 M368 320 H427" stroke="#9A6747" stroke-width="6"/>
+    <rect x="515" y="275" width="75" height="90" rx="5" fill="#F5C87C"/>
+    <rect x="523" y="283" width="59" height="74" fill="#FFE5A9"/>
+    <path d="M552 283 V357 M523 320 H582" stroke="#9A6747" stroke-width="6"/>
+    <rect x="452" y="315" width="48" height="105" rx="4" fill="#79513D"/>
+    <circle cx="490" cy="370" r="4" fill="#F5CF8B"/>
+  </g>
+
+  <!-- Snow on windowsills -->
+  <path d="M350 273 Q395 261 442 274 L442 283 H350Z" fill="#FFFFFF"/>
+  <path d="M505 273 Q552 260 600 274 L600 283 H505Z" fill="#FFFFFF"/>
+
+  <!-- Snow on cabin roof -->
+  <path d="M300 246 Q350 220 385 228 Q430 185 475 139 Q520 184 558 211 Q605 215 665 246"
+        stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- Little deer -->
+  <g transform="translate(190 340)">
+    <ellipse cx="0" cy="45" rx="29" ry="37" fill="#C58D68"/>
+    <path d="M-17 70 L-20 115 M10 70 L13 115 M-5 70 L-7 115 M23 68 L26 115"
+          stroke="#966448" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="5" cy="10" rx="18" ry="24" fill="#C58D68"/>
+    <ellipse cx="19" cy="28" rx="15" ry="12" fill="#EAC5A5"/>
+    <circle cx="16" cy="9" r="3" fill="#46352D"/>
+    <path d="M-5 -7 L-15 -35 M-15 -35 L-27 -47 M-15 -35 L-5 -53
+             M12 -8 L24 -36 M24 -36 L35 -49 M24 -36 L17 -53"
+          stroke="#80543F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-12 25 Q0 38 20 26" stroke="#BDE3F1" stroke-width="8"/>
+  </g>
+
+  <!-- Little fox -->
+  <g transform="translate(690 385)">
+    <ellipse cx="0" cy="45" rx="42" ry="26" fill="#D9824E"/>
+    <path d="M-30 50 Q-75 70 -55 95 Q-22 100 -5 70" fill="#D9824E"/>
+    <path d="M-55 95 Q-40 78 -25 80 Q-37 98 -55 95" fill="#FFF5E9"/>
+    <ellipse cx="20" cy="20" rx="29" ry="26" fill="#E58A55"/>
+    <path d="M0 5 L-4 -23 L20 -5 L36 -23 L45 12Z" fill="#D9824E"/>
+    <path d="M4 -4 L0 -17 L16 -6Z M31 -6 L37 -16 L39 2Z" fill="#F6C7B3"/>
+    <ellipse cx="35" cy="29" rx="20" ry="15" fill="#FFF3E6"/>
+    <circle cx="11" cy="17" r="3" fill="#49352F"/>
+    <circle cx="44" cy="29" r="4" fill="#51372D"/>
+    <path d="M-1 44 Q18 55 37 42" stroke="#B8D9EB" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Snowflakes -->
+  <g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".9">
+    <path d="M160 170 V194 M148 182 H172 M152 174 L168 190 M168 174 L152 190"/>
+    <path d="M700 190 V214 M688 202 H712 M692 194 L708 210 M708 194 L692 210"/>
+    <path d="M265 350 V370 M255 360 H275 M258 353 L272 367 M272 353 L258 367"/>
+    <path d="M820 300 V320 M810 310 H830 M813 303 L827 317 M827 303 L813 317"/>
+  </g>
+
+  <!-- Foreground snow -->
+  <path d="M0 470 Q180 420 340 470 T650 460 T900 450 V560 H0Z"
+        fill="#FFFFFF" opacity=".85"/>
+</svg>
