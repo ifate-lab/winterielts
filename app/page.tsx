@@ -49,12 +49,21 @@ export default function Home() {
   </a>
 </div>
 
-        <a
-          href="/dashboard"
-          className="rounded-full bg-[#527FA0] px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:shadow-xl active:scale-95"
-        >
-          Get Started →
-        </a>
+        <div className="flex items-center gap-3">
+  <a
+    href="/login"
+    className="rounded-full border border-[#527FA0] px-5 py-3 text-sm font-semibold text-[#527FA0] transition hover:bg-[#527FA0]/10 active:scale-95"
+  >
+    Login
+  </a>
+
+  <a
+    href="/dashboard"
+    className="rounded-full bg-[#527FA0] px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:shadow-xl active:scale-95"
+  >
+    Get Started →
+  </a>
+</div>
       </nav>
 
       {/* HERO SECTION */}
