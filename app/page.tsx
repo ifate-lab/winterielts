@@ -27,7 +27,7 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden bg-[#EDF5FB] text-[#344C60]">
       {/* NAVBAR */}
       <nav className="mx-auto flex max-w-7xl items-center justify-between rounded-full border border-white/70 bg-white/50 px-6 py-4 shadow-sm backdrop-blur-md">
-        <a href="#" className="flex items-center gap-2">
+        <a href="/" className="flex items-center gap-2">
           <span className="text-3xl">❄</span>
           <span className="text-lg font-bold tracking-widest">
             WINTER<span className="font-normal">IELTS</span>
@@ -48,6 +48,19 @@ export default function Home() {
     Your Journey
   </a>
 </div>
+
+<details className="relative md:hidden">
+  <summary className="cursor-pointer list-none rounded-full border border-[#DCE9F2] bg-white/70 px-5 py-3 text-sm font-semibold text-[#527FA0]">
+    ☰ Menu
+  </summary>
+
+  <div className="absolute right-0 top-14 z-50 flex w-48 flex-col gap-4 rounded-2xl border border-[#DCE9F2] bg-white p-5 text-sm font-medium shadow-xl">
+    <a href="#about" className="hover:text-[#668DAA]">About</a>
+    <a href="#features" className="hover:text-[#668DAA]">Features</a>
+    <a href="#practice" className="hover:text-[#668DAA]">Practice</a>
+    <a href="#journey" className="hover:text-[#668DAA]">Your Journey</a>
+  </div>
+</details>
 
         <div className="flex items-center gap-3">
   <a
@@ -192,11 +205,13 @@ export default function Home() {
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {features.map((feature) => {
   const href =
-    feature.title === "Reading"
-      ? "/practice/reading"
-      : feature.title === "Listening"
-        ? "/practice/listening"
-        : null;
+  feature.title === "Reading"
+    ? "/practice/reading"
+    : feature.title === "Listening"
+      ? "/practice/listening"
+      : feature.title === "Writing"
+        ? "/practice/writing"
+        : "/practice/speaking";
 
   const Card = (
     <div className="group relative h-full overflow-hidden rounded-3xl border border-[#DCE9F2] bg-gradient-to-br from-white to-[#F4F9FD] p-7 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-[#AFCBDF] hover:shadow-xl"
@@ -246,39 +261,56 @@ export default function Home() {
       Choose a skill, take your time, and make every practice session count.
     </p>
 
-    <div className="mt-12 grid gap-6 sm:grid-cols-2">
-      <a
-        href="/practice/reading"
-        className="group rounded-3xl border border-[#DCE9F2] bg-white/80 p-8 text-left shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-xl"
-      >
-        <span className="text-4xl">📖</span>
-        <h3 className="mt-5 font-serif text-2xl font-semibold text-[#344C60]">
-          Reading Practice
-        </h3>
-        <p className="mt-3 text-sm leading-7 text-[#71879A]">
-          Explore passages, understand texts, and sharpen your reading skills.
-        </p>
-        <p className="mt-6 text-sm font-semibold text-[#668DAA]">
-          Start Practicing →
-        </p>
-      </a>
+    <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+  {[
+    {
+      icon: "📖",
+      title: "Reading",
+      description: "Explore passages and sharpen your reading skills.",
+      href: "/practice/reading",
+    },
+    {
+      icon: "🎧",
+      title: "Listening",
+      description: "Train your ears and improve comprehension.",
+      href: "/practice/listening",
+    },
+    {
+      icon: "✍️",
+      title: "Writing",
+      description: "Master IELTS Writing Task 1 and Task 2.",
+      href: "/practice/writing",
+    },
+    {
+      icon: "🗣️",
+      title: "Speaking",
+      description: "Build confidence through speaking practice.",
+      href: "/practice/speaking",
+    },
+  ].map((item) => (
+    <a
+      key={item.title}
+      href={item.href}
+      className="group rounded-3xl border border-[#DCE9F2] bg-white/80 p-7 text-left shadow-sm transition duration-500 hover:-translate-y-2 hover:border-[#AFCBDF] hover:shadow-xl"
+    >
+      <span className="text-4xl transition-transform group-hover:scale-110">
+        {item.icon}
+      </span>
 
-      <a
-        href="/practice/listening"
-        className="group rounded-3xl border border-[#DCE9F2] bg-white/80 p-8 text-left shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-xl"
-      >
-        <span className="text-4xl">🎧</span>
-        <h3 className="mt-5 font-serif text-2xl font-semibold text-[#344C60]">
-          Listening Practice
-        </h3>
-        <p className="mt-3 text-sm leading-7 text-[#71879A]">
-          Train your ears, follow conversations, and improve comprehension.
-        </p>
-        <p className="mt-6 text-sm font-semibold text-[#668DAA]">
-          Start Practicing →
-        </p>
-      </a>
-    </div>
+      <h3 className="mt-5 font-serif text-2xl font-semibold text-[#344C60]">
+        {item.title} Practice
+      </h3>
+
+      <p className="mt-3 text-sm leading-7 text-[#71879A]">
+        {item.description}
+      </p>
+
+      <p className="mt-6 text-sm font-semibold text-[#668DAA]">
+        Start Practicing →
+      </p>
+    </a>
+  ))}
+</div>
   </div>
 </section>
 

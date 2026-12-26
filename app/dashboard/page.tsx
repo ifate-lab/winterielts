@@ -461,7 +461,9 @@ function changeMonth(offset: number) {
     ? "/practice/reading"
     : skill.name === "Listening"
       ? "/practice/listening"
-      : "#"
+      : skill.name === "Writing"
+        ? "/practice/writing"
+        : "/practice/speaking"
 }
         className="rounded-3xl border border-[#DCE9F2] bg-white p-6 shadow-sm"
       >
